@@ -1,0 +1,579 @@
+{
+  "success": true,
+  "poNumber": "CI4PO05788",
+  "status": "partially_matched",
+  "documents": {
+    "po": {
+      "id": "6a2a9775c96edd6cfb3a769e",
+      "poDate": "2026-03-17",
+      "vendorName": "M/s AFP",
+      "createdAt": "2026-06-11T11:09:41.845Z"
+    },
+    "grns": [
+      {
+        "id": "6a2a9781c96edd6cfb3a76a2",
+        "grnNumber": "CI4000020234",
+        "grnDate": "2026-03-24",
+        "createdAt": "2026-06-11T11:09:53.923Z"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "6a2a97ebc96edd6cfb3a76a6",
+        "invoiceNumber": "IN25MH2504251",
+        "invoiceDate": "2026-03-24",
+        "createdAt": "2026-06-11T11:11:39.478Z"
+      }
+    ]
+  },
+  "itemMatching": [
+    {
+      "poItemCode": "11423",
+      "description": "Cheesy Spicy Veg Momos 24.0 Pieces",
+      "poQuantity": 50,
+      "totalReceivedQuantity": 50,
+      "totalInvoicedQuantity": 50,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0503",
+          "quantity": 50
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "11797",
+      "description": "Meatigo Hot Wings 250.0 g",
+      "poQuantity": 75,
+      "totalReceivedQuantity": 75,
+      "totalInvoicedQuantity": 75,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-M-F-1703",
+          "quantity": 75
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "18003",
+      "description": "Meatigo Chicken Curry Cut Skinless Frozen 450.0 g",
+      "poQuantity": 120,
+      "totalReceivedQuantity": 30,
+      "totalInvoicedQuantity": 30,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-M-F-0620",
+          "quantity": 30
+        }
+      ],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "18004",
+      "description": "Meatigo Chicken Boneless Breast Frozen 450.0 g",
+      "poQuantity": 540,
+      "totalReceivedQuantity": 30,
+      "totalInvoicedQuantity": 30,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-M-F-0619",
+          "quantity": 30
+        }
+      ],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "18906",
+      "description": "Spring Rolls Veg Frozen 240.0 g",
+      "poQuantity": 175,
+      "totalReceivedQuantity": 0,
+      "totalInvoicedQuantity": 0,
+      "invoiceItemsMapped": [],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "253430",
+      "description": "Pork Salami 200.0 g",
+      "poQuantity": 75,
+      "totalReceivedQuantity": 75,
+      "totalInvoicedQuantity": 75,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0249",
+          "quantity": 75
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "33387",
+      "description": "Frozen Chicken Chilli Salami 200.0 g",
+      "poQuantity": 75,
+      "totalReceivedQuantity": 75,
+      "totalInvoicedQuantity": 75,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0234",
+          "quantity": 75
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "33388",
+      "description": "Frozen Chicken Pepperoni Salami 100.0 g",
+      "poQuantity": 120,
+      "totalReceivedQuantity": 0,
+      "totalInvoicedQuantity": 0,
+      "invoiceItemsMapped": [],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "33390",
+      "description": "Chicken Seekh Kebab 500.0 g",
+      "poQuantity": 272,
+      "totalReceivedQuantity": 272,
+      "totalInvoicedQuantity": 272,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0413",
+          "quantity": 272
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "398656",
+      "description": "Meatigo Chicken Drumsticks 450.0 g",
+      "poQuantity": 270,
+      "totalReceivedQuantity": 270,
+      "totalInvoicedQuantity": 270,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-M-F-0602",
+          "quantity": 270
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "414867",
+      "description": "Chinese Veg Spring Rolls 240.0 g",
+      "poQuantity": 25,
+      "totalReceivedQuantity": 25,
+      "totalInvoicedQuantity": 25,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-1707",
+          "quantity": 25
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "432518",
+      "description": "Meatigo Chicken Kheema 450.0 g",
+      "poQuantity": 360,
+      "totalReceivedQuantity": 360,
+      "totalInvoicedQuantity": 360,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-M-F-0622",
+          "quantity": 360
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "4459",
+      "description": "Original Chicken Momos 24.0 Pieces",
+      "poQuantity": 475,
+      "totalReceivedQuantity": 475,
+      "totalInvoicedQuantity": 475,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0505",
+          "quantity": 475
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "4460",
+      "description": "Spicy Chicken Momos 24.0 Pieces",
+      "poQuantity": 325,
+      "totalReceivedQuantity": 325,
+      "totalInvoicedQuantity": 325,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0512",
+          "quantity": 325
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "4461",
+      "description": "Veg & Paneer Momos 24.0 Pieces",
+      "poQuantity": 75,
+      "totalReceivedQuantity": 75,
+      "totalInvoicedQuantity": 75,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0514",
+          "quantity": 75
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "453259",
+      "description": "Chicken Cheese & Onion Sausage 250.0 g",
+      "poQuantity": 40,
+      "totalReceivedQuantity": 40,
+      "totalInvoicedQuantity": 40,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0335",
+          "quantity": 40
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "4694",
+      "description": "Original Chicken Momos 10.0 Pieces",
+      "poQuantity": 450,
+      "totalReceivedQuantity": 450,
+      "totalInvoicedQuantity": 450,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0504",
+          "quantity": 450
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "4695",
+      "description": "Spicy Chicken Momos 10.0 Pieces",
+      "poQuantity": 100,
+      "totalReceivedQuantity": 0,
+      "totalInvoicedQuantity": 0,
+      "invoiceItemsMapped": [],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "4697",
+      "description": "Veg & Paneer Momos 10.0 Pieces",
+      "poQuantity": 400,
+      "totalReceivedQuantity": 400,
+      "totalInvoicedQuantity": 400,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0513",
+          "quantity": 400
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "469735",
+      "description": "Meatigo Everyday Chicken Breast (Frozen) 150.0 g",
+      "poQuantity": 90,
+      "totalReceivedQuantity": 90,
+      "totalInvoicedQuantity": 90,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-M-F-1728",
+          "quantity": 90
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "4698",
+      "description": "Chicken Ham 200.0 g",
+      "poQuantity": 150,
+      "totalReceivedQuantity": 0,
+      "totalInvoicedQuantity": 0,
+      "invoiceItemsMapped": [],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "4699",
+      "description": "Pork Sausage 250.0 g",
+      "poQuantity": 40,
+      "totalReceivedQuantity": 40,
+      "totalInvoicedQuantity": 40,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0323",
+          "quantity": 40
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "4700",
+      "description": "Pork Ham 200.0 g",
+      "poQuantity": 50,
+      "totalReceivedQuantity": 50,
+      "totalInvoicedQuantity": 50,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0236",
+          "quantity": 50
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "4701",
+      "description": "Pork Breakfast Bacon 300.0 g",
+      "poQuantity": 20,
+      "totalReceivedQuantity": 0,
+      "totalInvoicedQuantity": 0,
+      "invoiceItemsMapped": [],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "470663",
+      "description": "Whole Wheat Momos - Veg & Paneer 330.0 g",
+      "poQuantity": 80,
+      "totalReceivedQuantity": 40,
+      "totalInvoicedQuantity": 40,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0580",
+          "quantity": 40
+        }
+      ],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "489632",
+      "description": "Tandoori Momos - Chicken 280.0 g",
+      "poQuantity": 35,
+      "totalReceivedQuantity": 0,
+      "totalInvoicedQuantity": 0,
+      "invoiceItemsMapped": [],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "49168",
+      "description": "Peri Peri Veg Momos 15.0 Pieces",
+      "poQuantity": 80,
+      "totalReceivedQuantity": 80,
+      "totalInvoicedQuantity": 80,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0527",
+          "quantity": 80
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "498695",
+      "description": "Chicken Salami 200.0 g",
+      "poQuantity": 25,
+      "totalReceivedQuantity": 25,
+      "totalInvoicedQuantity": 25,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0247",
+          "quantity": 25
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "526303",
+      "description": "Chicken Pepper & Herb Sausage 250.0 g",
+      "poQuantity": 20,
+      "totalReceivedQuantity": 0,
+      "totalInvoicedQuantity": 0,
+      "invoiceItemsMapped": [],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "598770",
+      "description": "Pork Breakfast Bacon 150.0 g",
+      "poQuantity": 36,
+      "totalReceivedQuantity": 36,
+      "totalInvoicedQuantity": 36,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0102",
+          "quantity": 36
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "6664",
+      "description": "Chicken Sausages 250.0 g",
+      "poQuantity": 380,
+      "totalReceivedQuantity": 380,
+      "totalInvoicedQuantity": 380,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0321",
+          "quantity": 380
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "6665",
+      "description": "Chicken Cheese & Chilli Sausages 250.0 g",
+      "poQuantity": 100,
+      "totalReceivedQuantity": 0,
+      "totalInvoicedQuantity": 0,
+      "invoiceItemsMapped": [],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "730016",
+      "description": "Whole Wheat Chicken Momos 330.0 g",
+      "poQuantity": 80,
+      "totalReceivedQuantity": 80,
+      "totalInvoicedQuantity": 80,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0581",
+          "quantity": 80
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "750414",
+      "description": "Super Saver Chicken Momo Pack (Chef Momos) 1.0 kg",
+      "poQuantity": 72,
+      "totalReceivedQuantity": 72,
+      "totalInvoicedQuantity": 72,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0501",
+          "quantity": 72
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "755774",
+      "description": "Chicken & Cheese Momos 540.0 g",
+      "poQuantity": 25,
+      "totalReceivedQuantity": 25,
+      "totalInvoicedQuantity": 25,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0564",
+          "quantity": 25
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "790919",
+      "description": "Meatigo Everyday Fish Fillet 200.0 g",
+      "poQuantity": 30,
+      "totalReceivedQuantity": 30,
+      "totalInvoicedQuantity": 30,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-M-F-1729",
+          "quantity": 30
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "81521",
+      "description": "Peri Peri Chicken Momos 250.0 g",
+      "poQuantity": 640,
+      "totalReceivedQuantity": 640,
+      "totalInvoicedQuantity": 640,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0542",
+          "quantity": 640
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "89201",
+      "description": "Chicken English Breakfast Sausage 1.0 kg",
+      "poQuantity": 162,
+      "totalReceivedQuantity": 0,
+      "totalInvoicedQuantity": 0,
+      "invoiceItemsMapped": [],
+      "status": "partially_matched"
+    },
+    {
+      "poItemCode": "205950",
+      "description": "Frozen Pork Pepperoni Salami 100.0 g",
+      "poQuantity": 40,
+      "totalReceivedQuantity": 40,
+      "totalInvoicedQuantity": 40,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-0237",
+          "quantity": 40
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "poItemCode": "507809",
+      "description": "Pizza Minis - Chicken Tikka 180.0 g",
+      "poQuantity": 50,
+      "totalReceivedQuantity": 50,
+      "totalInvoicedQuantity": 50,
+      "invoiceItemsMapped": [
+        {
+          "invoiceNumber": "IN25MH2504251",
+          "invoiceItemCode": "FG-P-F-1911",
+          "quantity": 50
+        }
+      ],
+      "status": "matched"
+    }
+  ],
+  "mismatchReasons": [],
+  "updatedAt": "2026-06-11T11:11:39.562Z"
+}

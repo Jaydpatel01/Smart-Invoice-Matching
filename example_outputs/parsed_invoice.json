@@ -1,0 +1,204 @@
+{
+  "success": true,
+  "message": "Document uploaded and parsed successfully.",
+  "document": {
+    "id": "6a2a97ebc96edd6cfb3a76a6",
+    "documentType": "invoice",
+    "poNumber": "CI4PO05788",
+    "parsedData": {
+      "invoiceNumber": "IN25MH2504251",
+      "poNumber": "CI4PO05788",
+      "invoiceDate": "2026-03-24",
+      "items": [
+        {
+          "itemCode": "FG-P-F-0503",
+          "description": "PSM Cheesy Spicy Vegetable Momos24Pcs",
+          "quantity": 50,
+          "rate": 220.76
+        },
+        {
+          "itemCode": "FG-M-F-1703",
+          "description": "Meatigo RTC Meatigo Hot Wings 250g",
+          "quantity": 75,
+          "rate": 126.67
+        },
+        {
+          "itemCode": "FG-M-F-0620",
+          "description": "Meatigo Chicken Curry Cuts 450g (5%)",
+          "quantity": 30,
+          "rate": 141.14
+        },
+        {
+          "itemCode": "FG-M-F-0619",
+          "description": "Meatigo Chicken Boneless Breast 450g (5%)",
+          "quantity": 30,
+          "rate": 199.05
+        },
+        {
+          "itemCode": "FG-P-F-0249",
+          "description": "PSM PorkPlainSalami200g",
+          "quantity": 75,
+          "rate": 188.19
+        },
+        {
+          "itemCode": "FG-P-F-0234",
+          "description": "PSM Frozen Chicken Chilli Salami200g",
+          "quantity": 75,
+          "rate": 126.67
+        },
+        {
+          "itemCode": "FG-P-F-0413",
+          "description": "PSM Frozen Chicken SeekhKabab 500g",
+          "quantity": 272,
+          "rate": 228
+        },
+        {
+          "itemCode": "FG-M-F-0602",
+          "description": "Meatigo Chicken Drumsticks 450g (5%)",
+          "quantity": 270,
+          "rate": 188.19
+        },
+        {
+          "itemCode": "FG-P-F-1707",
+          "description": "PSM Spring Roll- Chinese Veg 240g",
+          "quantity": 25,
+          "rate": 119.43
+        },
+        {
+          "itemCode": "FG-M-F-0622",
+          "description": "Meatigo Chicken Keema (Mince) 450g (5%)",
+          "quantity": 360,
+          "rate": 199.05
+        },
+        {
+          "itemCode": "FG-P-F-0505",
+          "description": "PSM Chicken Momos24Pcs",
+          "quantity": 475,
+          "rate": 220.76
+        },
+        {
+          "itemCode": "FG-P-F-0512",
+          "description": "PSM Spicy Chicken Momos24Pcs",
+          "quantity": 325,
+          "rate": 220.76
+        },
+        {
+          "itemCode": "FG-P-F-0514",
+          "description": "PSM Vegetable & Paneer Momos24Pcs",
+          "quantity": 75,
+          "rate": 202.67
+        },
+        {
+          "itemCode": "FG-P-F-0335",
+          "description": "PSM Chicken Cheese & Onion Sausage 250g",
+          "quantity": 40,
+          "rate": 144.76
+        },
+        {
+          "itemCode": "FG-P-F-0504",
+          "description": "PSM Chicken Momos10Pcs",
+          "quantity": 450,
+          "rate": 133.9
+        },
+        {
+          "itemCode": "FG-P-F-0513",
+          "description": "PSM Vegetable & Paneer Momos10Pcs",
+          "quantity": 400,
+          "rate": 112.19
+        },
+        {
+          "itemCode": "FG-M-F-1728",
+          "description": "Meatigo RTC Everyday Chicken Breast 150g",
+          "quantity": 90,
+          "rate": 119.43
+        },
+        {
+          "itemCode": "FG-P-F-0323",
+          "description": "PSM Frozen Pork Sausage 250g",
+          "quantity": 40,
+          "rate": 170.1
+        },
+        {
+          "itemCode": "FG-P-F-0236",
+          "description": "PSM Frozen Pork Ham 200g",
+          "quantity": 50,
+          "rate": 177.33
+        },
+        {
+          "itemCode": "FG-P-F-0580",
+          "description": "PSM Whole Wheat Momos- Veg & Paneer 330g",
+          "quantity": 40,
+          "rate": 162.86
+        },
+        {
+          "itemCode": "FG-P-F-0527",
+          "description": "PSM Peri Peri Veg Momos 15Pcs",
+          "quantity": 80,
+          "rate": 88.67
+        },
+        {
+          "itemCode": "FG-P-F-0247",
+          "description": "PSM Frozen Chicken Salami 200g",
+          "quantity": 25,
+          "rate": 137.52
+        },
+        {
+          "itemCode": "FG-P-F-0102",
+          "description": "PSM Frozen Pork Breakfast Bacon 150g",
+          "quantity": 36,
+          "rate": 152
+        },
+        {
+          "itemCode": "FG-P-F-0321",
+          "description": "PSM Frozen Chicken Sausage 250g",
+          "quantity": 380,
+          "rate": 130.29
+        },
+        {
+          "itemCode": "FG-P-F-0581",
+          "description": "PSM Whole Wheat Momos- Chicken 330g",
+          "quantity": 80,
+          "rate": 170.1
+        },
+        {
+          "itemCode": "FG-P-F-0501",
+          "description": "PSM FS Chef Momo- Chicken 1kg",
+          "quantity": 72,
+          "rate": 247.62
+        },
+        {
+          "itemCode": "FG-P-F-0564",
+          "description": "PSM Cheese & Chicken Momos 540g",
+          "quantity": 25,
+          "rate": 238.86
+        },
+        {
+          "itemCode": "FG-M-F-1729",
+          "description": "Meatigo RTC Everyday Fish Fillet 200g",
+          "quantity": 30,
+          "rate": 188.19
+        },
+        {
+          "itemCode": "FG-P-F-0542",
+          "description": "Peri Peri Chicken Momos 250g",
+          "quantity": 640,
+          "rate": 72.02
+        },
+        {
+          "itemCode": "FG-P-F-0237",
+          "description": "PSM Frozen Pork Pepperoni Salami 100g",
+          "quantity": 40,
+          "rate": 133.9
+        },
+        {
+          "itemCode": "FG-P-F-1911",
+          "description": "PSM Pizza Minis- Chicken Tikka 180g",
+          "quantity": 50,
+          "rate": 115.09
+        }
+      ]
+    },
+    "originalFilename": "Invoice.pdf",
+    "createdAt": "2026-06-11T11:11:39.478Z"
+  }
+}

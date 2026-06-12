@@ -1,0 +1,177 @@
+{
+  "info": {
+    "name": "Three-Way Match Engine",
+    "_postman_id": "3wm-engine-collection",
+    "description": "API collection for the Three-Way Match Engine.\n\nSet the `baseUrl` variable to your server URL (default: http://localhost:3000).\n\nUpload flow:\n1. Upload PO  → POST /api/documents/upload\n2. Upload GRN → POST /api/documents/upload\n3. Upload Invoice → POST /api/documents/upload\n4. Check match → GET /api/match/:poNumber",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string",
+      "description": "Base URL of the server"
+    },
+    {
+      "key": "poNumber",
+      "value": "",
+      "type": "string",
+      "description": "Set this to the poNumber returned from any upload response"
+    },
+    {
+      "key": "documentId",
+      "value": "",
+      "type": "string",
+      "description": "Set this to the document id returned from an upload response"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
+        },
+        "description": "Verify the server is running."
+      },
+      "response": []
+    },
+    {
+      "name": "Upload PO",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "documentType",
+              "value": "po",
+              "type": "text",
+              "description": "Must be 'po', 'grn', or 'invoice'"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "src": [],
+              "description": "Select your PO PDF file"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/documents/upload",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "documents", "upload"]
+        },
+        "description": "Upload a Purchase Order PDF. Copy the returned 'poNumber' and set it as the {{poNumber}} collection variable."
+      },
+      "response": []
+    },
+    {
+      "name": "Upload GRN",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "documentType",
+              "value": "grn",
+              "type": "text"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "src": [],
+              "description": "Select your GRN PDF file"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/documents/upload",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "documents", "upload"]
+        },
+        "description": "Upload a Goods Receipt Note PDF."
+      },
+      "response": []
+    },
+    {
+      "name": "Upload Invoice",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "documentType",
+              "value": "invoice",
+              "type": "text"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "src": [],
+              "description": "Select your Invoice PDF file"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/documents/upload",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "documents", "upload"]
+        },
+        "description": "Upload an Invoice PDF."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Match Result",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/match/{{poNumber}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "match", "{{poNumber}}"]
+        },
+        "description": "Get the three-way match result for a PO. Set the {{poNumber}} collection variable first."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Document by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/documents/{{documentId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "documents", "{{documentId}}"]
+        },
+        "description": "Retrieve a parsed document by its MongoDB ID. Set the {{documentId}} collection variable first."
+      },
+      "response": []
+    },
+    {
+      "name": "[TEST ONLY] Reset PO Data",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/test/reset/{{poNumber}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "test", "reset", "{{poNumber}}"]
+        },
+        "description": "TEST-ONLY: Deletes all Document and MatchResult records for a PO number. Available in development/test mode only (NODE_ENV != 'production')."
+      },
+      "response": []
+    }
+  ]
+}
